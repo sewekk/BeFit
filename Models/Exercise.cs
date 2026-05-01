@@ -25,12 +25,14 @@ namespace BeFit.Models
         [Display(Name = "Typ ćwiczenia")]
         public int ExerciseTypeId { get; set; }
 
+        [Display(Name = "Typ ćwiczenia")]
         public virtual ExerciseType? ExerciseType { get; set; }
 
         [Required(ErrorMessage = "Sesja treningowa jest wymagana.")]
         [Display(Name = "Sesja treningowa")]
         public int SessionId { get; set; }
 
+        [Display(Name = "Sesja treningowa")]
         public virtual Session? Session { get; set; }
     }
 }
